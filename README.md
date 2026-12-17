@@ -14,13 +14,13 @@ An automated, data-driven trading tool designed to screen Indian market equities
 
 | Asset | Price | Fast (5 EMA) / Slow (31 EMA) | Trend | Signal |
 |---|---|---|---|---|
-| SBIN.NS | 1075.8 | 5/31 | **DOWNTREND** | **SELL** |
-| DRREDDY.NS | 1371.0 | 5/31 | **UPTREND** | **BUY** |
-| TITAN.NS | 4750.0 | 5/31 | **DOWNTREND** | **HOLD** |
-| BAJAJFINSV.NS | 1866.7 | 5/31 | **DOWNTREND** | **HOLD** |
-| TRENT.NS | 3154.0 | 5/31 | **UPTREND** | **BUY** |
-| MARUTI.NS | 13600.0 | 5/31 | **DOWNTREND** | **SELL** |
-| BAJFINANCE.NS | 1078.8 | 5/31 | **DOWNTREND** | **SELL** |
+| SBIN.NS | 1085.2 | 5/31 | **DOWNTREND** | **SELL** |
+| DRREDDY.NS | 1388.7 | 5/31 | **UPTREND** | **HOLD** |
+| TITAN.NS | 4704.0 | 5/31 | **DOWNTREND** | **HOLD** |
+| BAJAJFINSV.NS | 1853.9 | 5/31 | **DOWNTREND** | **HOLD** |
+| TRENT.NS | 3229.9 | 5/31 | **DOWNTREND** | **HOLD** |
+| MARUTI.NS | 13499.0 | 5/31 | **UPTREND** | **BUY** |
+| BAJFINANCE.NS | 1075.4 | 5/31 | **DOWNTREND** | **HOLD** |
 
 ---
 
